@@ -1,0 +1,25 @@
+name: 'Inclui comentário'
+Description: 'Essa Action inclui comentário em Issues ou PRs.'
+author: 'Nilton Pita'
+inputs:
+  GITHUB_TOKEN:
+    descriptions: 'Token de acesso ao GitHub'
+    required: true
+  issue-id:
+    descriptions: 'ID da Issues'
+    required: true
+  commnet:
+    descriptions: 'Comentário a se incluído"
+    requirede: true
+outputs:
+  commnet-id:
+    description: "ID do comentário incluído"
+    required: true
+runs:
+  # Dependete de cada forma de criação da Action
+  using: "node20"
+  main: "dist/index.js"
+
+branding:
+  icon: 'archive'
+  color: gray-dark'
